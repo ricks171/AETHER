@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="aether.png">aether_icon.png</file>
+    </qresource>
+</RCC>

@@ -1,12 +1,13 @@
 
 cmake_minimum_required(VERSION 3.25)
 
-project(AETHER VERSION 3.0.0 LANGUAGES CXX)
+project(AETHER VERSION 3.0.0 LANGUAGES CXX RC)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 set(CMAKE_AUTOMOC ON)
+set(CMAKE_AUTORCC ON)
 
 find_package(Qt6 6.12 REQUIRED COMPONENTS Widgets Concurrent Network)
 
@@ -46,7 +47,7 @@ set(AETHER_SOURCES
     src/pages/settings/SettingsPage.cpp
 )
 
-add_executable(AETHER WIN32 src/main.cpp ${AETHER_SOURCES})
+add_executable(AETHER WIN32 src/main.cpp resources/aether.qrc resources/aether.rc ${AETHER_SOURCES})
 target_link_libraries(AETHER PRIVATE Qt6::Widgets Qt6::Concurrent Qt6::Network PowrProf Psapi Iphlpapi Ws2_32)
 
 add_executable(AETHER_smoke src/tests/page_smoke.cpp ${AETHER_SOURCES})

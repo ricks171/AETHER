@@ -3,10 +3,12 @@
 #include "ui/widgets/AetherTheme.h"
 #include "i18n/AetherI18n.h"
 #include <QSettings>
+#include <QIcon>
 
 int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
+    app.setWindowIcon(QIcon(":/icons/aether.png"));
     app.setApplicationVersion("3.0.0");
     app.setStyleSheet(AetherTheme::styleSheet());
     QSettings settings("AETHER", "Hardware Monitor");

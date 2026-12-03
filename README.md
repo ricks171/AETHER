@@ -17,7 +17,8 @@ From PowerShell in the project directory:
   -DCMAKE_BUILD_TYPE=Debug `
   -DCMAKE_PREFIX_PATH='C:/Qt/6.12.1/mingw_64' `
   -DCMAKE_MAKE_PROGRAM='C:/Qt/Tools/Ninja/ninja.exe' `
-  -DCMAKE_CXX_COMPILER='C:/Qt/Tools/mingw1510_64/bin/g++.exe'
+  -DCMAKE_CXX_COMPILER='C:/Qt/Tools/mingw1510_64/bin/g++.exe' `
+  -DCMAKE_RC_COMPILER='C:/Qt/Tools/mingw1510_64/bin/windres.exe'
 & 'C:/Qt/Tools/CMake_64/bin/cmake.exe' --build build --config Debug
 .\build\AETHER.exe
 ```

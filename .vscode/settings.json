@@ -1,5 +1,8 @@
 {
     "cmake.cmakePath": "C:/Qt/Tools/CMake_64/bin/cmake.exe",
     "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.configureSettings": {
+        "CMAKE_RC_COMPILER": "C:/Qt/Tools/mingw1510_64/bin/windres.exe"
+    },
     "localpilot.editTool": "edit_file"
 }
