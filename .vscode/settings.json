@@ -1,0 +1,5 @@
+{
+    "cmake.cmakePath": "C:/Qt/Tools/CMake_64/bin/cmake.exe",
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "localpilot.editTool": "edit_file"
+}

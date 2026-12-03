@@ -1,0 +1,29 @@
+# CMake / Ninja builds and generated files
+/build/
+/build-*/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/compile_commands.json
+/.ninja_*
+
+# Local checkpoints and archives
+/backup_*/
+/AETHER_backup_*/
+*.zip
+
+# Editor, Qt and temporary files
+*.user
+*.user.*
+*.autosave
+*.tmp
+*.temp
+*.bak
+*.orig
+*~
+*.log
+Thumbs.db
+.DS_Store
+
+# LocalPilot's machine-specific notes
+/.localpilot/
