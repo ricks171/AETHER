@@ -1,6 +1,7 @@
 # CMake / Ninja builds and generated files
 /build/
 /build-*/
+/dist/
 /cmake-build-*/
 /CMakeFiles/
 /CMakeCache.txt

@@ -46,7 +46,7 @@ set(AETHER_SOURCES
     src/pages/settings/SettingsPage.cpp
 )
 
-add_executable(AETHER src/main.cpp ${AETHER_SOURCES})
+add_executable(AETHER WIN32 src/main.cpp ${AETHER_SOURCES})
 target_link_libraries(AETHER PRIVATE Qt6::Widgets Qt6::Concurrent Qt6::Network PowrProf Psapi Iphlpapi Ws2_32)
 
 add_executable(AETHER_smoke src/tests/page_smoke.cpp ${AETHER_SOURCES})

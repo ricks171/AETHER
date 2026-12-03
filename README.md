@@ -30,6 +30,8 @@ The smoke test checks navigation, page sampling, settings, all five translations
 & 'C:/Qt/Tools/CMake_64/bin/ctest.exe' --test-dir build --output-on-failure
 ```
 
+For a portable Windows distribution, build with `-DCMAKE_BUILD_TYPE=Release`, copy `AETHER.exe` and the generated `i18n` directory into a package folder, then run `windeployqt --release` on the copied executable. Distribute the entire folder as a ZIP; the executable needs the bundled DLLs and plugins beside it. The package does not include NVIDIA-SMI, which is supplied by a compatible NVIDIA driver.
+
 ## Project structure
 
 - `src/pages`: Dashboard, CPU, GPU, RAM, Storage, Network and Settings pages.
